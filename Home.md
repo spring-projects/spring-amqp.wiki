@@ -4,4 +4,4 @@ We prefer pull requests from topic branches; the [Spring Integration Wiki][2] ha
 
 
 [1]:https://github.com/SpringSource/spring-framework/blob/master/CONTRIBUTING.md
-[2]:https://github.com/SpringSource/spring-integration/wiki/Contributor-Guidelines
+[2]:https://github.com/SpringSource/spring-integration/blob/master/CONTRIBUTING.md
