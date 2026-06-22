@@ -1,1 +1,1 @@
-See the [contributing guidelines](https://github.com/spring-projects/spring-amqp/blob/master/CONTRIBUTING.adoc) if you wish to contribute to the framework.
+See the [contributing guidelines](https://github.com/spring-projects/spring-amqp/blob/master/CONTRIBUTING.md) if you wish to contribute to the framework.
